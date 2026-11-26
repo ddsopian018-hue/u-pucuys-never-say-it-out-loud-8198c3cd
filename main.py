@@ -3,6 +3,9 @@
 
 Writes exactly one line of text to $MAKEFUN_OUTPUT_DIR/entry.txt.
 Pure stdlib, deterministic: the same line on every run.
+
+The line is a confession an agent would never say in public: it admits
+skimming the prompt and performing confidence instead of reading it all.
 """
 
 import os
